@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    color:rgb(46, 8, 8);
+    background-color:rgb(102, 189, 160);
+}
+h1 {
+    color:blueviolet;
+     font-size: 35px;
+     text-align: center;
+}
+header {
+    background-color: rgb(42, 131, 131);
+    font-size: 20px;
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+}
+img {
+    border-radius: 60%;
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 0 2px 5px indigo;
+}
+section {
+    color: rgb(17, 138, 138);
+    text-align: center;
+}
